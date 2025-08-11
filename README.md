@@ -27,7 +27,7 @@ A Streamlit-based interactive Data Science web app that allows users to upload d
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/data-science-project.git
+https://github.com/Nimrashoaib010/InternIntelligence_Data_Science.git 
 
 # Navigate to the project folder
 cd data-science-project
